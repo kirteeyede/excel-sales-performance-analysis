@@ -1,28 +1,60 @@
-# Excel Sales Performance Analysis
+Excel Sales Performance Analysis
 
-## Project overview
-This beginner-friendly Excel portfolio project analyzes a sample retail sales dataset for the year 2025.
+Project Overview
 
-## Files
-- `Sales_Performance_Analysis.xlsx` — workbook with Raw Data, Cleaned Data, KPI Summary, and Dashboard sheets.
-- `sales_dataset.csv` — source dataset used in the workbook.
+This project analyzes a sample retail sales dataset using Microsoft Excel to identify sales trends, regional performance, and product category performance.
 
-## Key analysis
-- Total sales, total orders, units sold, and average order value
-- Sales by region
-- Sales by product category
-- Dashboard charts for regional and category sales
+Objectives
 
-## Tools used
+- Analyze overall sales performance.
+- Calculate key performance indicators (KPIs).
+- Compare sales across different regions.
+- Identify top-performing product categories.
+- Create an interactive-style sales dashboard using Excel charts.
+
+Tools & Technologies
+
 - Microsoft Excel
-- Excel tables, SUM, COUNTA, AVERAGE, SUMIF
-- Charts and KPI summary
+- Excel Formulas
+- Data Cleaning
+- Data Analysis
+- Charts and Dashboard
 
-## Dataset note
-The dataset is synthetic and created for learning and portfolio demonstration. It does not represent a real company or customer data.
+Excel Skills Used
 
-## How to use
-1. Open `Sales_Performance_Analysis.xlsx` in Microsoft Excel.
-2. Review the `Raw Data` and `Cleaned Data` sheets.
-3. Check formulas in `KPI Summary`.
-4. View the charts in `Dashboard`.
+- SUM
+- AVERAGE
+- COUNTA
+- SUMIF
+- Excel Tables
+- Data Formatting
+- Column and Category-wise Analysis
+
+Key Performance Indicators
+
+Metric| Result
+Total Sales| ₹52,51,105.50
+Total Orders| 120
+Total Units Sold| 571
+Average Order Value| ₹43,759.21
+
+Key Insights
+
+- East region recorded the highest sales.
+- Electronics was the highest-performing product category.
+- The dataset contains 120 sales transactions.
+- The dashboard presents regional and category-wise sales comparisons.
+
+Project Files
+
+- "Sales_Performance_Analysis.xlsx" – Excel workbook containing raw data, cleaned data, KPI summary, and dashboard.
+- "sales_dataset.csv" – Sample sales dataset.
+- "README.md" – Project documentation.
+
+Dataset Information
+
+This project uses a synthetic dataset created for educational and portfolio purposes. It does not contain real company or customer data.
+
+Conclusion
+
+This project demonstrates the use of Microsoft Excel for data cleaning, KPI calculation, sales analysis, and dashboard creation.
