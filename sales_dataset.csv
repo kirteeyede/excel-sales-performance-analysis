@@ -1,0 +1,121 @@
+Order_ID,Order_Date,Region,Salesperson,Product,Category,Quantity,Unit_Price_INR,Discount,Sales_INR
+ORD-0001,2025-03-15,West,Aarav,Desk,Furniture,5,9200,0.1,41400.0
+ORD-0002,2025-11-26,West,Kabir,Office Chair,Furniture,8,6500,0.1,46800.0
+ORD-0003,2025-08-14,East,Diya,Headphones,Electronics,1,1800,0.05,1710.0
+ORD-0004,2025-10-23,South,Aarav,Office Chair,Furniture,4,6500,0,26000
+ORD-0005,2025-02-14,North,Aarav,Notebook Pack,Stationery,6,220,0.15,1122.0
+ORD-0006,2025-08-05,West,Aarav,Pen Set,Stationery,4,150,0,600
+ORD-0007,2025-10-04,East,Kabir,Printer,Electronics,7,12500,0.05,83125.0
+ORD-0008,2025-10-12,South,Kabir,Notebook Pack,Stationery,3,220,0,660
+ORD-0009,2025-11-08,West,Kabir,Pen Set,Stationery,2,150,0.15,255.0
+ORD-0010,2025-10-05,North,Aarav,Desk,Furniture,8,9200,0.15,62560.0
+ORD-0011,2025-07-05,West,Rohan,Headphones,Electronics,5,1800,0.1,8100.0
+ORD-0012,2025-06-21,East,Rohan,Laptop,Electronics,5,52000,0.05,247000.0
+ORD-0013,2025-07-15,West,Aarav,Notebook Pack,Stationery,3,220,0,660
+ORD-0014,2025-12-12,West,Aarav,Notebook Pack,Stationery,1,220,0.05,209.0
+ORD-0015,2025-10-09,South,Diya,Desk,Furniture,4,9200,0,36800
+ORD-0016,2025-08-10,East,Meera,Laptop,Electronics,5,52000,0,260000
+ORD-0017,2025-07-08,South,Rohan,Office Chair,Furniture,1,6500,0.15,5525.0
+ORD-0018,2025-12-23,West,Diya,Office Chair,Furniture,8,6500,0.15,44200.0
+ORD-0019,2025-04-04,South,Diya,Headphones,Electronics,8,1800,0.1,12960.0
+ORD-0020,2025-06-24,South,Diya,Notebook Pack,Stationery,1,220,0.1,198.0
+ORD-0021,2025-05-07,North,Rohan,Pen Set,Stationery,1,150,0,150
+ORD-0022,2025-06-15,East,Aarav,Notebook Pack,Stationery,3,220,0,660
+ORD-0023,2025-11-18,East,Rohan,Headphones,Electronics,8,1800,0.15,12240.0
+ORD-0024,2025-08-18,East,Kabir,Printer,Electronics,8,12500,0.05,95000.0
+ORD-0025,2025-06-18,West,Diya,Pen Set,Stationery,1,150,0.1,135.0
+ORD-0026,2025-01-15,North,Aarav,Printer,Electronics,5,12500,0.1,56250.0
+ORD-0027,2025-03-12,South,Diya,Headphones,Electronics,5,1800,0.15,7650.0
+ORD-0028,2025-10-14,East,Aarav,Desk,Furniture,8,9200,0,73600
+ORD-0029,2025-07-27,South,Kabir,Desk,Furniture,7,9200,0,64400
+ORD-0030,2025-11-23,West,Kabir,Notebook Pack,Stationery,6,220,0.1,1188.0
+ORD-0031,2025-01-16,North,Aarav,Headphones,Electronics,1,1800,0.05,1710.0
+ORD-0032,2025-02-20,East,Diya,Desk,Furniture,4,9200,0.15,31280.0
+ORD-0033,2025-11-15,North,Diya,Office Chair,Furniture,5,6500,0.15,27625.0
+ORD-0034,2025-02-06,West,Rohan,Notebook Pack,Stationery,7,220,0.05,1463.0
+ORD-0035,2025-03-14,North,Rohan,Office Chair,Furniture,2,6500,0.1,11700.0
+ORD-0036,2025-07-07,South,Aarav,Office Chair,Furniture,3,6500,0.15,16575.0
+ORD-0037,2025-09-06,South,Aarav,Headphones,Electronics,8,1800,0.15,12240.0
+ORD-0038,2025-05-03,East,Aarav,Printer,Electronics,6,12500,0.15,63750.0
+ORD-0039,2025-07-07,East,Diya,Headphones,Electronics,1,1800,0.1,1620.0
+ORD-0040,2025-04-23,South,Kabir,Printer,Electronics,7,12500,0.1,78750.0
+ORD-0041,2025-09-14,West,Meera,Printer,Electronics,6,12500,0.05,71250.0
+ORD-0042,2025-08-24,North,Diya,Notebook Pack,Stationery,4,220,0.15,748.0
+ORD-0043,2025-12-06,North,Aarav,Desk,Furniture,7,9200,0.15,54740.0
+ORD-0044,2025-01-09,East,Meera,Notebook Pack,Stationery,5,220,0.1,990.0
+ORD-0045,2025-03-11,West,Diya,Office Chair,Furniture,5,6500,0.05,30875.0
+ORD-0046,2025-09-11,North,Meera,Pen Set,Stationery,3,150,0.1,405.0
+ORD-0047,2025-07-29,East,Meera,Pen Set,Stationery,6,150,0.1,810.0
+ORD-0048,2025-03-06,East,Aarav,Pen Set,Stationery,6,150,0.05,855.0
+ORD-0049,2025-08-06,East,Rohan,Pen Set,Stationery,7,150,0.15,892.5
+ORD-0050,2025-07-16,West,Diya,Desk,Furniture,7,9200,0.15,54740.0
+ORD-0051,2025-02-26,East,Kabir,Headphones,Electronics,4,1800,0.1,6480.0
+ORD-0052,2025-03-12,East,Diya,Laptop,Electronics,6,52000,0.1,280800.0
+ORD-0053,2025-01-22,North,Diya,Printer,Electronics,1,12500,0.1,11250.0
+ORD-0054,2025-06-01,South,Diya,Headphones,Electronics,3,1800,0.05,5130.0
+ORD-0055,2025-11-07,North,Rohan,Pen Set,Stationery,5,150,0,750
+ORD-0056,2025-08-18,North,Kabir,Printer,Electronics,8,12500,0.05,95000.0
+ORD-0057,2025-09-16,West,Rohan,Laptop,Electronics,3,52000,0.15,132600.0
+ORD-0058,2025-08-01,North,Rohan,Desk,Furniture,6,9200,0.15,46920.0
+ORD-0059,2025-07-07,North,Meera,Laptop,Electronics,3,52000,0.15,132600.0
+ORD-0060,2025-02-06,South,Rohan,Notebook Pack,Stationery,7,220,0.1,1386.0
+ORD-0061,2025-08-05,North,Aarav,Laptop,Electronics,4,52000,0,208000
+ORD-0062,2025-01-16,North,Kabir,Pen Set,Stationery,1,150,0.05,142.5
+ORD-0063,2025-10-28,West,Diya,Notebook Pack,Stationery,1,220,0.05,209.0
+ORD-0064,2025-11-29,East,Diya,Desk,Furniture,6,9200,0.15,46920.0
+ORD-0065,2025-01-31,East,Diya,Desk,Furniture,2,9200,0.1,16560.0
+ORD-0066,2025-11-04,South,Rohan,Office Chair,Furniture,2,6500,0.15,11050.0
+ORD-0067,2025-03-05,West,Meera,Laptop,Electronics,4,52000,0.05,197600.0
+ORD-0068,2025-06-12,East,Kabir,Printer,Electronics,6,12500,0.15,63750.0
+ORD-0069,2025-04-10,East,Aarav,Desk,Furniture,8,9200,0.1,66240.0
+ORD-0070,2025-05-17,South,Kabir,Headphones,Electronics,6,1800,0.15,9180.0
+ORD-0071,2025-05-10,East,Meera,Printer,Electronics,8,12500,0.1,90000.0
+ORD-0072,2025-03-30,East,Kabir,Laptop,Electronics,2,52000,0.15,88400.0
+ORD-0073,2025-06-21,East,Rohan,Headphones,Electronics,5,1800,0.15,7650.0
+ORD-0074,2025-02-06,South,Kabir,Office Chair,Furniture,6,6500,0.15,33150.0
+ORD-0075,2025-11-14,East,Kabir,Desk,Furniture,4,9200,0.1,33120.0
+ORD-0076,2025-06-22,East,Meera,Office Chair,Furniture,3,6500,0.1,17550.0
+ORD-0077,2025-12-10,North,Rohan,Laptop,Electronics,6,52000,0,312000
+ORD-0078,2025-12-11,East,Diya,Headphones,Electronics,8,1800,0,14400
+ORD-0079,2025-05-25,North,Diya,Pen Set,Stationery,8,150,0.05,1140.0
+ORD-0080,2025-11-23,North,Diya,Headphones,Electronics,4,1800,0.1,6480.0
+ORD-0081,2025-06-08,West,Diya,Notebook Pack,Stationery,3,220,0.15,561.0
+ORD-0082,2025-08-27,West,Rohan,Desk,Furniture,7,9200,0.15,54740.0
+ORD-0083,2025-10-30,West,Kabir,Office Chair,Furniture,4,6500,0.05,24700.0
+ORD-0084,2025-07-24,East,Diya,Printer,Electronics,6,12500,0.1,67500.0
+ORD-0085,2025-07-19,East,Meera,Laptop,Electronics,2,52000,0.1,93600.0
+ORD-0086,2025-04-02,East,Meera,Headphones,Electronics,7,1800,0.1,11340.0
+ORD-0087,2025-01-26,West,Aarav,Desk,Furniture,1,9200,0.05,8740.0
+ORD-0088,2025-03-23,South,Aarav,Notebook Pack,Stationery,5,220,0.05,1045.0
+ORD-0089,2025-06-07,North,Diya,Pen Set,Stationery,7,150,0.15,892.5
+ORD-0090,2025-09-28,East,Kabir,Headphones,Electronics,4,1800,0.15,6120.0
+ORD-0091,2025-03-06,South,Kabir,Pen Set,Stationery,6,150,0.05,855.0
+ORD-0092,2025-01-18,West,Aarav,Laptop,Electronics,4,52000,0.1,187200.0
+ORD-0093,2025-08-12,East,Aarav,Desk,Furniture,3,9200,0,27600
+ORD-0094,2025-07-24,North,Aarav,Desk,Furniture,7,9200,0.1,57960.0
+ORD-0095,2025-10-06,North,Kabir,Notebook Pack,Stationery,8,220,0.15,1496.0
+ORD-0096,2025-01-13,East,Aarav,Office Chair,Furniture,7,6500,0.05,43225.0
+ORD-0097,2025-04-23,East,Meera,Notebook Pack,Stationery,5,220,0.1,990.0
+ORD-0098,2025-12-14,North,Rohan,Office Chair,Furniture,7,6500,0,45500
+ORD-0099,2025-06-27,North,Aarav,Printer,Electronics,6,12500,0.1,67500.0
+ORD-0100,2025-03-14,North,Kabir,Pen Set,Stationery,1,150,0,150
+ORD-0101,2025-04-01,East,Diya,Headphones,Electronics,3,1800,0.05,5130.0
+ORD-0102,2025-12-05,South,Rohan,Pen Set,Stationery,7,150,0,1050
+ORD-0103,2025-03-27,East,Aarav,Desk,Furniture,8,9200,0.1,66240.0
+ORD-0104,2025-04-16,South,Aarav,Office Chair,Furniture,7,6500,0.15,38675.0
+ORD-0105,2025-05-30,North,Kabir,Notebook Pack,Stationery,6,220,0.1,1188.0
+ORD-0106,2025-07-02,East,Aarav,Desk,Furniture,6,9200,0.15,46920.0
+ORD-0107,2025-06-02,East,Diya,Notebook Pack,Stationery,5,220,0,1100
+ORD-0108,2025-05-03,South,Aarav,Pen Set,Stationery,1,150,0.1,135.0
+ORD-0109,2025-08-09,East,Rohan,Laptop,Electronics,2,52000,0.05,98800.0
+ORD-0110,2025-04-23,East,Rohan,Pen Set,Stationery,1,150,0.15,127.5
+ORD-0111,2025-12-05,West,Diya,Office Chair,Furniture,1,6500,0.1,5850.0
+ORD-0112,2025-02-18,West,Meera,Pen Set,Stationery,4,150,0,600
+ORD-0113,2025-12-11,West,Kabir,Pen Set,Stationery,3,150,0.05,427.5
+ORD-0114,2025-04-08,South,Kabir,Pen Set,Stationery,7,150,0.1,945.0
+ORD-0115,2025-08-18,South,Aarav,Printer,Electronics,3,12500,0.15,31875.0
+ORD-0116,2025-04-01,East,Kabir,Headphones,Electronics,7,1800,0.05,11970.0
+ORD-0117,2025-12-17,West,Kabir,Laptop,Electronics,6,52000,0.15,265200.0
+ORD-0118,2025-04-13,South,Kabir,Laptop,Electronics,7,52000,0.15,309400.0
+ORD-0119,2025-02-13,South,Rohan,Printer,Electronics,3,12500,0.05,35625.0
+ORD-0120,2025-04-30,West,Meera,Printer,Electronics,3,12500,0,37500
