@@ -58,3 +58,7 @@ This project uses a synthetic dataset created for educational and portfolio purp
 Conclusion
 
 This project demonstrates the use of Microsoft Excel for data cleaning, KPI calculation, sales analysis, and dashboard creation.
+
+## Dashboard Preview
+
+![Sales Dashboard](sales-dashboard.png)
